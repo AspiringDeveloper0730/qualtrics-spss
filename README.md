@@ -20,4 +20,4 @@ My mom had 50 surveys on Qualtrics that she needed to manually go through each w
 - zipfile
 
 ## Contact
-If you have any questions or would like someone to modify this script for your specific scenario, feel free to reach out to me at hassan@hey.com
+If you have any questions or would like someone to modify this script for your specific scenario, feel free to reach out to me at art.franco.dev@gmail.com
